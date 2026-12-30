@@ -139,10 +139,10 @@ When Renovate creates a PR:
 Manual version updates are rarely needed. If you must update manually, edit the pinned build args in the Dockerfile (versions below are illustrative — the Dockerfile holds the current pins):
 
 ```dockerfile
-# renovate: datasource=repology depName=alpine_3_24/nodejs versioning=loose
-ARG NODEJS_VERSION=24.x.y-rN
-# renovate: datasource=repology depName=alpine_3_24/npm versioning=loose
-ARG NPM_VERSION=11.x.y-rN
+# renovate: datasource=repology depName=alpine_3_25/nodejs versioning=loose
+ARG NODEJS_VERSION=26.x.y-rN
+# renovate: datasource=repology depName=alpine_3_25/npm versioning=loose
+ARG NPM_VERSION=12.x.y-rN
 ```
 
 When manually updating the Node.js or npm version:
@@ -153,7 +153,7 @@ When manually updating the Node.js or npm version:
 4. Update the expected versions in `test/nodejs_command_test.yml` if the Node.js or npm major changed
 5. Update version numbers in documentation
 
-When the Alpine base moves to a new release branch (e.g. 3.24 → 3.25), the Repology package names embed the branch and must follow manually: update `alpine_3_24/nodejs` and `alpine_3_24/npm` in the two `# renovate:` comments to the new branch, and re-pin both versions to what that branch ships. The `FROM` line, `base.name` label, and metadata test are kept aligned by Renovate.
+When the Alpine base moves to a new release branch (e.g. 3.25 → 3.26), the Repology package names embed the branch and must follow manually: update `alpine_3_25/nodejs` and `alpine_3_25/npm` in the two `# renovate:` comments to the new branch, and re-pin both versions to what that branch ships. The `FROM` line, `base.name` label, and metadata test are kept aligned by Renovate.
 
 ### Adding npm Packages
 
