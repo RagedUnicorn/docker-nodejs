@@ -5,14 +5,14 @@ commandTests:
     command: 'node'
     args: ['--version']
     expectedOutput:
-      - 'v24'
+      - 'v26'
     exitCode: 0
 
   - name: 'npm version check'
     command: 'npm'
     args: ['--version']
     expectedOutput:
-      - '11.'
+      - '12.'
     exitCode: 0
 
   # Alpine's npm defaults the user-facing global prefix to /usr/local; the
@@ -35,7 +35,7 @@ commandTests:
     command: 'node'
     args: ['-e', 'console.log(process.version)']
     expectedOutput:
-      - 'v24'
+      - 'v26'
     exitCode: 0
 
   - name: 'Node.js os module'

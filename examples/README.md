@@ -39,7 +39,7 @@ docker run -v ${PWD}/examples:/app ragedunicorn/nodejs:latest hello-world.js
 
 ```
 Hello, World from Docker Node.js!
-Node.js version: v24.x.x
+Node.js version: v26.x.x
 Platform: linux 6.x.x-...
 ```
 

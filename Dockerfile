@@ -3,10 +3,10 @@
 ############################################
 FROM alpine:3.25.1
 
-# renovate: datasource=repology depName=alpine_3_24/nodejs versioning=loose
-ARG NODEJS_VERSION=24.24.0-r0
-# renovate: datasource=repology depName=alpine_3_24/npm versioning=loose
-ARG NPM_VERSION=11.12.1-r0
+# renovate: datasource=repology depName=alpine_3_25/nodejs versioning=loose
+ARG NODEJS_VERSION=26.15.1-r0
+# renovate: datasource=repology depName=alpine_3_25/npm versioning=loose
+ARG NPM_VERSION=12.2.3-r0
 ARG BUILD_DATE
 ARG VERSION
 

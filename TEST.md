@@ -195,7 +195,7 @@ $env:NODEJS_TEST_VERSION="<node-major>-alpine<alpine-version>-<build>"; docker c
 
 ### Node.js Version Mismatches
 
-Node.js and npm are pinned Alpine packages. When the pinned `NODEJS_VERSION` changes major (e.g. 24 → 26), the expected output in `test/nodejs_command_test.yml` (`v24`) must be updated to match; the same applies to the npm major (`11.`).
+Node.js and npm are pinned Alpine packages. When the pinned `NODEJS_VERSION` changes major (e.g. 26 → 28), the expected output in `test/nodejs_command_test.yml` (`v26`) must be updated to match; the same applies to the npm major (`12.`).
 
 To find the current versions in the image:
 
@@ -310,7 +310,7 @@ The `test-all` service returns:
 
 When updating the Docker image:
 
-1. **Node.js version updates**: A major bump (24 → 26) requires updating the expected `v24` output in `nodejs_command_test.yml`; minor and patch bumps need no test changes
+1. **Node.js version updates**: A major bump (26 → 28) requires updating the expected `v26` output in `nodejs_command_test.yml`; minor and patch bumps need no test changes
 2. **Alpine version updates**: Renovate keeps the `base.name` label and `nodejs_metadata_test.yml` in sync with the `FROM` version, so no manual edit is needed for the drift to resolve
 3. **New functionality**: Add corresponding tests to verify behavior
 4. **Label changes**: Update metadata tests to match new labels
